@@ -1,1 +1,1 @@
-tag_name: build-${{ github.run_number }}
+anchor = "*)\n    printf 'Unsupported target: %s\\n' \"$TARGET\" >&2"
