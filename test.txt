@@ -1,1 +1,1 @@
-test
+tag_name: build-${{ github.run_number }}
